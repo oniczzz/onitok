@@ -5,7 +5,7 @@ import yt_dlp
 from telegram import Update
 from telegram.ext import ApplicationBuilder, MessageHandler, filters, ContextTypes
 
-BOT_TOKEN = "8937476078:AAGHiJkXoApD4sOxg4DBOpiDvSq0Uj_6PyU"
+BOT_TOKEN = "YOU TOKEN"
 
 def is_tiktok_url(text):
     pattern = r'(https?://)?(www\.)?(tiktok\.com|vm\.tiktok\.com|vt\.tiktok\.com)/.+'
